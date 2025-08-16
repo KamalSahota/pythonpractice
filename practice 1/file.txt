@@ -1,0 +1,4 @@
+This is example program
+Just for testing
+This program can calculate lines start with T or another alphabet
+So lets see if it works

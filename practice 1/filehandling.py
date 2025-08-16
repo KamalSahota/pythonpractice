@@ -1,0 +1,5 @@
+file1=open("file.txt","r+")
+#print(file1.readlines())
+#print(file1.readline())
+print(file1.read())
+#file2=open("file.txt","w+")

@@ -1,0 +1,27 @@
+Here are some beginner-friendly projects that can help you test your if and else skills:
+
+1. **Rock, Paper, Scissors Game**: This project involves creating a game where the user plays against the computer. You will need to use random.choice(), if statements, and getting user input[1][5].
+
+2. **Guess the Number Game**: This project involves creating a game where the user tries to guess a randomly generated number. You will need to use if/else statements[1][5].
+
+3. **Hangman Game**: This project involves creating a game where the user tries to guess a word by guessing individual letters. You will need to work with dictionaries, lists, and nested if statements[1].
+
+4. **Color Flipper**: This project involves creating a web page that changes colors when a button is clicked. You will need to use if/else statements[2].
+
+5. **Counter**: This project involves creating a web page that displays a counter that can be incremented or decremented. You will need to use if/else statements[2].
+
+6. **Review Carousel**: This project involves creating a web page that displays a carousel of reviews. You will need to use if/else statements[2].
+
+7. **Countdown Timer**: This project involves creating a countdown timer using the time and math modules. You will need to use if/else statements[1].
+
+8. **Mad Libs**: This project involves creating a game where the user inputs words to fill in the blanks of a story. You will need to work with conditionals and functions[1].
+
+These projects are just a few examples of what you can do to test your if and else skills. Remember to watch tutorials, build the project, break it apart and rebuild it your own way. Experiment with adding new features or using different methods. That will test if you have really learned the concepts or not[1][2][5].
+
+Citations:
+[1] https://www.freecodecamp.org/news/python-projects-for-beginners/
+[2] https://www.freecodecamp.org/news/javascript-projects-for-beginners/
+[3] https://bootcamp.cvn.columbia.edu/blog/java-projects-for-beginners-to-gain-skills/
+[4] https://youtube.com/watch?v=1d3zBaj5Ko4
+[5] https://www.kdnuggets.com/2022/10/beginner-friendly-python-projects-fun.html
+[6] https://www.simplilearn.com/tutorials/python-tutorial/python-if-else-statement
